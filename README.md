@@ -13,10 +13,10 @@ I am **Jaypee Palacios**, a developer with a flair for coding and database manag
 
 ### 🏆 Certifications
 
-* [Oracle Cloud Infrastructure 2023 AI Certified Foundations Associate]((https://catalog-education.oracle.com/ords/certview/sharebadge?id=F9D567E3135B399BB004C399B3562E317C371C3C7F2A284ADA4939E987D345BF))
-* [Oracle Cloud Data Management 2023 Certified Foundations Associate]((https://catalog-education.oracle.com/ords/certview/sharebadge?id=D345BA8D6535182E03AFE7C46DA0B5E07FE0C86ECD46B1AE832A44AFE0C49CCE))
-* [Oracle Cloud Infrastructure 2023 Certified Foundations Associate]((https://catalog-education.oracle.com/ords/certview/sharebadge?id=D266EAC77E404BC627130DABE0460E319FC333E9168FC2794E88F911689B3F37))
-* [SQL and Relational Databases 101]((https://courses.cognitiveclass.ai/certificates/d8689ed683214f5493baa868f80d1c83))
+* [Oracle Cloud Infrastructure 2023 AI Certified Foundations Associate](https://catalog-education.oracle.com/ords/certview/sharebadge?id=F9D567E3135B399BB004C399B3562E317C371C3C7F2A284ADA4939E987D345BF)
+* [Oracle Cloud Data Management 2023 Certified Foundations Associate](https://catalog-education.oracle.com/ords/certview/sharebadge?id=D345BA8D6535182E03AFE7C46DA0B5E07FE0C86ECD46B1AE832A44AFE0C49CCE)
+* [Oracle Cloud Infrastructure 2023 Certified Foundations Associate](https://catalog-education.oracle.com/ords/certview/sharebadge?id=D266EAC77E404BC627130DABE0460E319FC333E9168FC2794E88F911689B3F37)
+* [SQL and Relational Databases 101](https://courses.cognitiveclass.ai/certificates/d8689ed683214f5493baa868f80d1c83)
 
 ---
 
