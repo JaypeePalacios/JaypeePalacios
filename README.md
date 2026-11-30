@@ -1,3 +1,5 @@
+<img src="https://www.image2url.com/r2/default/images/1795953069368-8e39a0e3-ddb0-48a6-a7f9-e571922e422d.png" alt="Jaypee Palacios" width="160" />
+
 # Hi there, I'm Jaypee Palacios 👋
 
 I am **Jaypee Palacios**, a developer with a flair for coding and database management skills. I thrive on tackling complex problems and crafting elegant solutions. My journey in tech started when I took the **BS Information Technology** program, where I began building a strong foundation in software development and data systems.
