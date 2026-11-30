@@ -1,9 +1,10 @@
-<img src="https://www.image2url.com/r2/default/images/1795953069368-8e39a0e3-ddb0-48a6-a7f9-e571922e422d.png" alt="Jaypee Palacios" width="160" />
+<img align="left" width="150" height="" alt="0786b076-1dae-4573-a062-e61aea63692a (1)" src="https://github.com/user-attachments/assets/30d2d184-be84-4037-8645-1c291cfe3c74" />
 
-# Hi there, I'm Jaypee Palacios 👋
+### Hi there, I'm Jaypee Palacios
 
 I am **Jaypee Palacios**, a developer with a flair for coding and database management skills. I thrive on tackling complex problems and crafting elegant solutions. My journey in tech started when I took the **BS Information Technology** program, where I began building a strong foundation in software development and data systems.
 
+<br clear="left"/>
 ---
 
 ### 🎓 Education
