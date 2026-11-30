@@ -40,4 +40,4 @@ I am **Jaypee Palacios**, a developer with a flair for coding and database manag
 ### 📫 Connect With Me
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)]([https://www.linkedin.com/in/your-profile-link](https://www.linkedin.com/in/jaypee-palacios-a7342041a/))
-[![Email](https://img.shields.io/badge/Email-juandelacruz%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jaypeepalacios52@gmail.com)
+[![Email](https://img.shields.io/badge/Email-jaypeepalacios52%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jaypeepalacios52@gmail.com)
