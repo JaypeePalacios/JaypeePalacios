@@ -1,20 +1,24 @@
-<img align="left" width="150" height="" alt="0786b076-1dae-4573-a062-e61aea63692a (1)" src="https://github.com/user-attachments/assets/30d2d184-be84-4037-8645-1c291cfe3c74" />
+<img align="left" width="150" alt="Jaypee Palacios" src="https://github.com/user-attachments/assets/30d2d184-be84-4037-8645-1c291cfe3c74" />
 
-### Hi there, I'm Jaypee Palacios
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=15&duration=3000&pause=50000&color=58A6FF&vCenter=true&width=540&height=35&lines=Hi+there%2C+I'm+Jaypee+Palacios!" alt="Hi there, I'm Jaypee Palacios!" />
+</a>
 
-I am **Jaypee Palacios**, a developer with a flair for coding and database management skills. I thrive on tackling complex problems and crafting elegant solutions. My journey in tech started when I took the **BS Information Technology** program, where I began building a strong foundation in software development and data systems.
+<img src="https://readme-typing-svg.demolab.com?font=VT323&size=19&duration=500&pause=1000&color=C9D1D9&multiline=true&width=540&height=125&lines=I+am+Jaypee+Palacios%2C+a+developer+with+a+flair+for+coding;and+database+management+skills.+I+thrive+on+tackling;complex+problems+and+crafting+elegant+solutions.+My;journey+in+tech+started+when+I+took+the+BS+Information;Technology+program." alt="Bio" />
 
 <br clear="left"/>
+
 ---
 
-### 🎓 Education
+<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=14&duration=1&pause=1000&color=58A6FF&vCenter=true&width=400&height=30&lines=Education" alt="Education" />
 
-* **Bachelor of Science in Information Technology**  
+- **Bachelor of Science in Information Technology**  
   *New Era University* | `2021 – Present`
 
 ---
 
-### 🏆 Certifications
+<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=14&duration=1&pause=1000&color=58A6FF&vCenter=true&width=400&height=30&lines=Certifications" alt="Certifications" />
+
 | Certification | Issuing Organization |
 |---|---|
 | [Oracle Cloud Infrastructure 2023 AI Certified Foundations Associate](https://catalog-education.oracle.com/pls/certview/sharebadge?id=F9D567E3135B399BB004C399B3562E317C371C3C7F2A284ADA4939E987D345BF) | Oracle |
@@ -24,7 +28,7 @@ I am **Jaypee Palacios**, a developer with a flair for coding and database manag
 
 ---
 
-### 🛠️ Skill Sets
+<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=14&duration=1&pause=1000&color=58A6FF&vCenter=true&width=400&height=30&lines=Skill+Sets" alt="Skill Sets" />
 
 **Programming Languages**  
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
@@ -41,7 +45,7 @@ I am **Jaypee Palacios**, a developer with a flair for coding and database manag
 
 ---
 
-### 📫 Connect With Me
+<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=14&duration=1&pause=1000&color=58A6FF&vCenter=true&width=400&height=30&lines=Connect+With+Me" alt="Connect With Me" />
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)]([https://www.linkedin.com/in/your-profile-link](https://www.linkedin.com/in/jaypee-palacios-a7342041a/))
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jaypee-palacios-a7342041a/)
 [![Email](https://img.shields.io/badge/Email-jaypeepalacios52%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jaypeepalacios52@gmail.com)
